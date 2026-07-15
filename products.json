@@ -1,0 +1,932 @@
+[
+
+      {
+    "id": "prod-01",
+    "name": "ปืนพก Mauser C96",
+    "category": "ตู้ที่ 4",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/1.mauser_C96.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/1.mauser_C96.png", 
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/1.mauser_C96.mp3", 
+    "targetId": "detail-prod-01"
+  },
+
+        {
+    "id": "prod-02",
+    "name": "ปืนพก Smith and Wesson",
+    "category": "ตู้ที่ 4",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/2.smith_and_wesson_model10.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/2.smith_and_wesson_model10.png", 
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/2.smith_and_wesson_model10.mp3", 
+    "targetId": "detail-prod-02"
+  },
+
+        {
+    "id": "prod-03",
+    "name": "ปืนพก Colt Police Special",
+    "category": "ตู้ที่ 4",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/3.colt_police_special.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/3.colt_police_special.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/3.colt_police_special.mp3", 
+    "targetId": "detail-prod-03"
+  },
+
+        {
+    "id": "prod-04",
+    "name": "ปืนพก Luger",
+    "category": "ตู้ที่ 4",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/4.luger.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/4.luger.png", 
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/4.luger.mp3", 
+    "targetId": "detail-prod-04"
+  },
+
+        {
+    "id": "prod-05",
+    "name": "ปืนพก Browning",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/5.fn_1910.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/5.fn_1910.png", 
+   "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/5.fn_1910.mp3", 
+    "targetId": "detail-prod-05"
+  },
+
+        {
+    "id": "prod-06",
+    "name": "ปืนพก Colt M1911",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/6.colt_m1911.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/6.colt_m1911.png", 
+   "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/6.colt_m1911.mp3", 
+    "targetId": "detail-prod-06"
+  },
+
+        {
+    "id": "prod-07",
+    "name": "ปืนพก Mauser M 1914",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/7.mauser_m1914.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/7.mauser_m1914.png", 
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/7.mauser_m1914.mp3", 
+    "targetId": "detail-prod-07"
+  },
+
+        {
+    "id": "prod-08",
+    "name": "ปืนพลุ Webley & Scott",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/8.flaregun.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/8.flaregun.png",
+  "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/8.flaregun.mp3", 
+    "targetId": "detail-prod-08"
+  },
+
+        {
+    "id": "prod-09",
+    "name": "ปืนพก Tokarev",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/9.tokarev.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/9.tokarev.png",  
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/9.tokarev.mp3", 
+    "targetId": "detail-prod-09"
+  },
+
+        {
+    "id": "prod-10",
+    "name": "ปืนพก Nagant",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/10.nagant_m1895.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/10.nagant_m1895.png", 
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/10.nagant_m1895.mp3", 
+    "targetId": "detail-prod-10"
+  },
+
+        {
+    "id": "prod-11",
+    "name": "ปืนพก FB Vis",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/11.fb_vis.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/11.fb_vis.png",  
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/11.fb_vis.mp3", 
+    "targetId": "detail-prod-11"
+  },
+
+        {
+    "id": "prod-12",
+    "name": "ปืนพก Makarov",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/12.makarov.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/12.makarov.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/12.makarov.mp3", 
+    "targetId": "detail-prod-12"
+  },
+
+        {
+    "id": "prod-13",
+    "name": "ปืนพก Colt Python",
+    "category": "ตู้ที่ 4",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/13.colt_python.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/13.colt_python.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/13.colt_python.mp3", 
+    "targetId": "detail-prod-13"
+  },
+
+        {
+    "id": "prod-14",
+    "name": "ปืนพก H&K VP70",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/14.hk_vp70.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/14.hk_vp70.png", 
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/14.hk_vp70.mp3", 
+    "targetId": "detail-prod-14"
+  },
+
+        {
+    "id": "prod-15",
+    "name": "ปืนพก Colt MUSTANG",
+    "category": "ตู้ที่ 4",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/15.colt_mustang.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/15.colt_mustang.png",  
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/15.colt_mustang.mp3", 
+    "targetId": "detail-prod-15"
+  },
+
+        {
+    "id": "prod-16",
+    "name": "ปืนพก Colt DOUBLE EAGLE",
+    "category": "ตู้ที่ 4",
+     "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/16.colt_double_eagle.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/pistol/16.colt_double_eagle.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/pistol/16.colt_double_eagle.mp3", 
+    "targetId": "detail-prod-16"
+  },
+
+        {
+    "id": "prod-17",
+    "name": "ปืน Colt M1855",
+    "category": "ตู้ที่ 5",
+     "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/1.colt_m1855.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/1.colt_m1855.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/1.colt_m1855.mp3", 
+    "targetId": "detail-prod-17"
+  },
+
+          {
+    "id": "prod-18",
+    "name": "ปืน Spencer carbine",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/2.spencer_m1865.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/2.spencer_m1865.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/2.spencer_m1865.mp3",
+    "targetId": "detail-prod-18"
+  },
+
+          {
+    "id": "prod-19",
+    "name": "ปืน Springfield",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/3.springfield_m1861.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/3.springfield_m1861.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/3.springfield_m1861.mp3", 
+    "targetId": "detail-prod-19"
+  },
+
+          {
+    "id": "prod-20",
+    "name": "ปืน Remington",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/4.reminton_m1867.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/4.reminton_m1867.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/4.reminton_m1867.mp3", 
+    "targetId": "detail-prod-20"
+  },
+
+          {
+    "id": "prod-21",
+    "name": "ปืน Green Brother Patent",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/5.green_brother_patent.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/5.green_brother_patent.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/5.green_brother_patent.mp3", 
+    "targetId": "detail-prod-21"
+  },
+
+          {
+    "id": "prod-22",
+    "name": "ปืน Winchester Model 1866",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6.winchester_m1866.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6.winchester_m1866.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6.winchester_m1866.mp3", 
+    "targetId": "detail-prod-22"
+  },
+
+          {
+    "id": "prod-23",
+    "name": "ปืน Chassepot",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7.chasspot_m1688.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7.chasspot_m1688.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/7.chasspot_m1688.mp3",
+    "targetId": "detail-prod-23"
+  },
+
+          {
+    "id": "prod-24",
+    "name": "ปืน Winchester Model 1873",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8.winchester_m1873.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8.winchester_m1873.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/8.winchester_m1873.mp3",
+    "targetId": "detail-prod-24"
+  },
+
+          {
+    "id": "prod-25",
+    "name": "ปืน Snieder",
+    "category": "ตู้ที่ 5",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9.snider_enfield.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9.snider_enfield.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/9.snider_enfield.mp3",
+    "targetId": "detail-prod-25"
+  },
+
+            {
+    "id": "prod-26",
+    "name": "ปืน Martini Henry M1871",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/10.martini_hentry_m1871.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/10.martini_hentry_m1871.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/10.martini_hentry_m1871.mp3",
+    "targetId": "detail-prod-26"
+  },
+
+            {
+    "id": "prod-27",
+    "name": "ปืน Mauser M1871",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/11.mauser_m1871.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/11.mauser_m1871.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/11.mauser_m1871.mp3",
+    "targetId": "detail-prod-27"
+  },
+
+            {
+    "id": "prod-28",
+    "name": "ปืน Fusil Gras mle 1874",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/12.gras_m1874.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/12.gras_m1874.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/12.gras_m1874.mp3",
+    "targetId": "detail-prod-28"
+  },
+
+            {
+    "id": "prod-29",
+    "name": "ปืน Mannlicher M1886",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/13.manchiler_m1886.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/13.manchiler_m1886.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/13.manchiler_m1886.mp3",
+    "targetId": "detail-prod-29"
+  },
+
+            {
+    "id": "prod-30",
+    "name": "ปืน Berthier M1916",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/14.betheir_m1919.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/14.betheir_m1919.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/14.betheir_m1919.mp3",
+    "targetId": "detail-prod-30"
+  },
+
+            {
+    "id": "prod-31",
+    "name": "ปืน Mannlicher M1895",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/15.manchiler_m1895.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/15.manchiler_m1895.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/15.manchiler_m1895.mp3",
+    "targetId": "detail-prod-31"
+  },
+
+            {
+    "id": "prod-32",
+    "name": "ปืน Wincherster M1897",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/16.winchester_m1987.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/16.winchester_m1987.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/16.winchester_m1987.mp3",
+    "targetId": "detail-prod-32"
+  },
+
+            {
+    "id": "prod-33",
+    "name": "ปืน Gewehr 98",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/17.gewehr_98.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/17.gewehr_98.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/17.gewehr_98.mp3",
+    "targetId": "detail-prod-33"
+  },
+
+            {
+    "id": "prod-34",
+    "name": "ปืน Remington M1901",
+    "category": "ตู้ที่ 6",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/18.reminton_rolling_block.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/6/18.reminton_rolling_block.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/6/18.reminton_rolling_block.mp3",
+    "targetId": "detail-prod-34"
+  },
+
+              {
+    "id": "prod-35",
+    "name": "ปืนเล็กยาวแบบ 46",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/19.type46.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/19.type46.png",
+    "audio": "",
+    "targetId": "detail-prod-35"
+  },
+
+              {
+    "id": "prod-36",
+    "name": "ปืนเล็กยาวแบบ 66",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/20.type66.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/20.type66.png",
+    "audio": "",
+    "targetId": "detail-prod-36"
+  },
+
+              {
+    "id": "prod-37",
+    "name": "ปืน Winchester model 12",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/21.winchester_m12.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/21.winchester_m12.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/7/21.winchester_m12.mp3",
+    "targetId": "detail-prod-37"
+  },
+
+              {
+    "id": "prod-38",
+    "name": "ปืนลูกซอง Robust",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/22.robust_26.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/22.robust_26.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/7/22.robust_26.mp3",
+    "targetId": "detail-prod-38"
+  },
+
+              {
+    "id": "prod-39",
+    "name": "ปืนพระราม 6",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/23.lee-enfield.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/23.lee-enfield.png",
+    "audio": "",
+    "targetId": "detail-prod-39"
+  },
+
+              {
+    "id": "prod-40",
+    "name": "ปืน Green Police Gun",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/24.green_police_gun_mk1.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/24.green_police_gun_mk1.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/7/24.green_police_gun_mk1.mp3",
+    "targetId": "detail-prod-40"
+  },
+
+              {
+    "id": "prod-41",
+    "name": "ปืน ZH-29",
+    "category": "ตู้ที่ 7",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/25.zh29.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/7/25.zh29.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/7/25.zh29.mp3",
+    "targetId": "detail-prod-41"
+  },
+  
+                {
+    "id": "prod-42",
+    "name": "ปืน M1 Garrand",
+    "category": "ตู้ที่ 8",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8/26.M1_Garand.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8/26.M1_Garand.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/8/26.M1_Garand.mp3",
+    "targetId": "detail-prod-42"
+  },
+
+                {
+    "id": "prod-43",
+    "name": "ปืน Mas-36",
+    "category": "ตู้ที่ 8",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8/27.MAS36.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8/27.MAS36.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/8/27.MAS36.mp3",
+    "targetId": "detail-prod-43"
+  },
+
+                {
+    "id": "prod-44",
+    "name": "ปืน M1 Carbine",
+    "category": "ตู้ที่ 8",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8/28.M1_Carbine.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/8/28.M1_Carbine.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/8/28.M1_Carbine.mp3",
+    "targetId": "detail-prod-44"
+  },
+
+                  {
+    "id": "prod-45",
+    "name": "ปืน Mosin-Nagant",
+    "category": "ตู้ที่ 9",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9/29.mosin_nagant.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9/29.mosin_nagant.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/9/29.mosin_nagant.mp3",
+    "targetId": "detail-prod-45"
+  },
+
+                  {
+    "id": "prod-46",
+    "name": "ปืน SKS rifle",
+    "category": "ตู้ที่ 9",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9/31.sks.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9/31.sks.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/9/31.sks.mp3",
+    "targetId": "detail-prod-46"
+  },
+
+                  {
+    "id": "prod-47",
+    "name": "ปืน Daisy air rifle",
+    "category": "ตู้ที่ 9",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9/32.daisy.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/9/32.daisy.png",
+       "audio": "",
+    "targetId": "detail-prod-47"
+  },
+
+                    {
+    "id": "prod-48",
+    "name": "ปืน Winchester Model 1200",
+    "category": "ตู้ที่ 10",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/10/33.Winchester_1200.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/10/33.Winchester_1200.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/10/33.Winchester_1200.mp3",
+    "targetId": "detail-prod-48"
+  },
+
+                    {
+    "id": "prod-49",
+    "name": "ปืนลูกซอง Steven",
+    "category": "ตู้ที่ 10",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/10/34.Stevens77.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/10/34.Stevens77.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/10/34.Stevens77.mp3",
+    "targetId": "detail-prod-49"
+  },
+
+                      {
+    "id": "prod-50",
+    "name": "ปืนเล็กยาว AK47",
+    "category": "ตู้ที่ 12",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/12/36.AK47.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/12/36.AK47.png",
+       "audio": "",
+    "targetId": "detail-prod-50"
+  },
+
+                        {
+    "id": "prod-51",
+    "name": "ปืนกลมือ Thompson",
+    "category": "ตู้ที่ 13",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/37.thompson.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/37.thompson.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/13/37.thompson.mp3",
+    "targetId": "detail-prod-51"
+  },
+
+                        {
+    "id": "prod-52",
+    "name": "ปืนกลมือ PPS",
+    "category": "ตู้ที่ 13",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/38.pps.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/38.pps.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/13/38.pps.mp3",
+    "targetId": "detail-prod-52"
+  },
+
+                        {
+    "id": "prod-53",
+    "name": "ปืนกลมือ M3",
+    "category": "ตู้ที่ 13",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/39.m3.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/39.m3.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/13/39.m3.mp3",
+    "targetId": "detail-prod-53"
+  },
+
+                        {
+    "id": "prod-54",
+    "name": "ปืนกลมือ MAT-49",
+    "category": "ตู้ที่ 13",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/40.mat_49.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/40.mat_49.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/13/40.mat_49.mp3",
+    "targetId": "detail-prod-54"
+  },
+
+                        {
+    "id": "prod-55",
+    "name": "ปืน M6 Aircrew survival weapon",
+    "category": "ตู้ที่ 13",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/41.m6_air_crew.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/41.m6_air_crew.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/13/41.m6_air_crew.mp3",
+    "targetId": "detail-prod-55"
+  },
+
+                        {
+    "id": "prod-56",
+    "name": "ปืนกลมือ MP18",
+    "category": "ตู้ที่ 13",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/42.mp_18.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/13/42.mp_18.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/13/42.mp_18.mp3",
+    "targetId": "detail-prod-56"
+  },
+
+                          {
+    "id": "prod-57",
+    "name": "ปืนเล็กยาว M16A1",
+    "category": "ตู้ที่ 14",
+   "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/43.m16a1.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/43.m16a1.png",
+       "audio": "",
+    "targetId": "detail-prod-57"
+  },
+
+                          {
+    "id": "prod-58",
+    "name": "ปืนเล็กยาว M16A2 พร้อมกล้องเล็ง",
+    "category": "ตู้ที่ 14",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/44.m16a1withscope.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/44.m16a1withscope.png",
+       "audio": "",
+    "targetId": "detail-prod-58"
+  },
+
+                          {
+    "id": "prod-59",
+    "name": "ปืนเล็กยาว M16A2",
+    "category": "ตู้ที่ 14",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/45.m16a2.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/45.m16a2.png",
+       "audio": "",
+    "targetId": "detail-prod-59"
+  },
+
+                          {
+    "id": "prod-60",
+    "name": "ปืนเล็กยาว M16A2 พร้อมขาทราย",
+    "category": "ตู้ที่ 14",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/46.m16a2bipod.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/14/46.m16a2bipod.png",
+       "audio": "",
+    "targetId": "detail-prod-60"
+  },
+
+                            {
+    "id": "prod-61",
+    "name": "ปืนกล VICKERS BERTHIER",
+    "category": "ตู้ที่ 15",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/15/47.VICKERS%20BERTHIER.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/15/47.VICKERS%20BERTHIER.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/15/47.VICKERS%20BERTHIER.mp3",
+    "targetId": "detail-prod-61"
+  },
+
+                              {
+    "id": "prod-62",
+    "name": "ปืน M16A2 Carbine",
+    "category": "ตู้ที่ 16",
+  "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/49.m16carbine.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/49.m16carbine.png",
+       "audio": "",
+    "targetId": "detail-prod-62"
+  },
+
+                              {
+    "id": "prod-63",
+    "name": "ปืนกลมือ Colt",
+    "category": "ตู้ที่ 16",
+ "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/50.coltsmg.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/50.coltsmg.png",
+       "audio": "",
+    "targetId": "detail-prod-63"
+  },
+
+                              {
+    "id": "prod-64",
+    "name": "ปืน M16A2 พร้อมเครื่องยิงลูกระเบิด",
+    "category": "ตู้ที่ 16",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/51.m16a2m203.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/51.m16a2m203.png",
+       "audio": "",
+    "targetId": "detail-prod-64"
+  },
+
+                              {
+    "id": "prod-65",
+    "name": "ปืน M16A2 Commando",
+    "category": "ตู้ที่ 16",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/52.m16a2commando.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/16/52.m16a2commando.png",
+       "audio": "",
+    "targetId": "detail-prod-65"
+  },
+
+                                {
+    "id": "prod-66",
+    "name": "ปืนกล Browning",
+    "category": "ตู้ที่ 17",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/17/53.browining_m1919.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/17/53.browining_m1919.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/17/53.browining_m1919.mp3",
+    "targetId": "detail-prod-66"
+  },
+
+                                {
+    "id": "prod-67",
+    "name": "ปืนกลเบาแบบ 11",
+    "category": "ตู้ที่ 17",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/17/54.type_11.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/17/54.type_11.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/17/54.type_11.mp3",
+    "targetId": "detail-prod-67"
+  },
+
+                                  {
+    "id": "prod-68",
+    "name": "ปืนกล Madsen",
+    "category": "ตู้ที่ 18",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/18/55.madsen.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/18/55.madsen.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/18/55.madsen.mp3",
+    "targetId": "detail-prod-68"
+  },
+
+                                  {
+    "id": "prod-69",
+    "name": "ปืนกล Lewis",
+    "category": "ตู้ที่ 18",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/18/56.lewis.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/18/56.lewis.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/18/56.lewis.mp3",
+    "targetId": "detail-prod-69"
+  },
+
+                                  {
+    "id": "prod-70",
+    "name": "ปืนกลเบา Chauchat",
+    "category": "ตู้ที่ 18",
+"image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/18/57.Chauchat.png",
+    "popupImage": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/18/57.Chauchat.png",
+       "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/18/57.Chauchat.mp3",
+    "targetId": "detail-prod-70"
+  },
+
+                                    {
+    "id": "prod-71",
+    "name": "ปืนกล ZB vz.26",
+    "category": "ตู้ที่ 19",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/58.7.zb_vz26.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/58.7.zb_vz26.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/19/58.zb_vz26.mp3",
+    "targetId": "detail-prod-71"
+  },
+
+                                    {
+    "id": "prod-72",
+    "name": "ปืนกล Hotchkiss",
+    "category": "ตู้ที่ 19",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/59.Hotchkiss_M1922.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/59.Hotchkiss_M1922.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/19/59.Hotchkiss_M1922.mp3",
+    "targetId": "detail-prod-72"
+  },
+
+                                    {
+    "id": "prod-73",
+    "name": "ปืนกล Degtyaryov",
+    "category": "ตู้ที่ 19",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/60.Degtyaryov.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/60.Degtyaryov.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/19/60.Degtyaryov.mp3",
+    "targetId": "detail-prod-73"
+  },
+
+                                      {
+    "id": "prod-74",
+    "name": "ปืนกลหนักแบบ 92",
+    "category": "ตู้ที่ 20",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/20/61.type_92.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/20/61.type_92.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/20/61.type_92.mp3",
+    "targetId": "detail-prod-74"
+  },
+
+                                      {
+    "id": "prod-75",
+    "name": "ปืนกล Degtyaryov",
+    "category": "ตู้ที่ 21",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/60.Degtyaryov.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/19/60.Degtyaryov.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/19/60.Degtyaryov.mp3",
+    "targetId": "detail-prod-75"
+  },
+
+                                        {
+    "id": "prod-76",
+    "name": "ปืนกล Browning M1919",
+    "category": "ตู้ที่ 22",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/22/63.browning1919.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/22/63.browning1919.png",
+    "audio": "",
+    "targetId": "detail-prod-76"
+  },
+
+                                          {
+    "id": "prod-77",
+    "name": "ปืนกลเบาแบบ 96",
+    "category": "ตู้ที่ 23",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/23/64.type_96.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/23/64.type_96.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/23/64.type_96.mp3",
+    "targetId": "detail-prod-77"
+  },
+
+                                            {
+    "id": "prod-78",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง PIAT",
+    "category": "ตู้ที่ 24",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/24/65.pait.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/24/65.pait.png",
+    "audio": "",
+    "targetId": "detail-prod-78"
+  },
+
+                                            {
+    "id": "prod-79",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง M1A1",
+    "category": "ตู้ที่ 24",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/24/66.m1a1.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/24/66.m1a1.png",
+    "audio": "",
+    "targetId": "detail-prod-79"
+  },
+
+                                              {
+    "id": "prod-80",
+    "name": "ปืนกล Jonhson M1941",
+    "category": "ตู้ที่ 25",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/67.johnson_m1941.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/67.johnson_m1941.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/25/67.johnson_m1941.mp3",
+    "targetId": "detail-prod-80"
+  },
+
+                                              {
+    "id": "prod-81",
+    "name": "ปืนกล PPSh41",
+    "category": "ตู้ที่ 25",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/68.ppsh_41.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/68.ppsh_41.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/25/68.ppsh_41.mp3",
+    "targetId": "detail-prod-81"
+  },
+
+                                              {
+    "id": "prod-82",
+    "name": "ปืนกลมือ Lanchester",
+    "category": "ตู้ที่ 25",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/69.lanchester.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/69.lanchester.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/25/69.lanchester.mp3",
+    "targetId": "detail-prod-82"
+  },
+
+                                              {
+    "id": "prod-83",
+    "name": "ปืนกลเบา Bren",
+    "category": "ตู้ที่ 25",
+     "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/70.bren.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/25/70.bren.png",
+    "audio": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/25/70.bren.mp3",
+    "targetId": "detail-prod-83"
+  },
+
+                                                {
+    "id": "prod-84",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง M20",
+    "category": "ตู้ที่ 26",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/71.m20.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/71.m20.png",
+    "audio": "",
+    "targetId": "detail-prod-84"
+  },
+
+                                                {
+    "id": "prod-85",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง M9A1",
+    "category": "ตู้ที่ 26",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/72.m9a1.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/72.m9a1.png",
+    "audio": "",
+    "targetId": "detail-prod-85"
+  },
+
+                                                {
+    "id": "prod-86",
+    "name": "เครื่องยิงลูกระเบิดขนาด 60 มม.",
+    "category": "ตู้ที่ 26",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/73.mortar60.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/73.mortar60.png",
+    "audio": "",
+    "targetId": "detail-prod-86"
+  },
+
+                                                {
+    "id": "prod-87",
+    "name": "เครื่องยิงลูกระเบิดขนาด 50 มม.",
+    "category": "ตู้ที่ 26",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/74.mortar50.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/74.mortar50.png",
+    "audio": "",
+    "targetId": "detail-prod-87"
+  },
+
+                                                {
+    "id": "prod-88",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง M20A1",
+    "category": "ตู้ที่ 26",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/75.m20a1.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/75.m20a1.png",
+    "audio": "",
+    "targetId": "detail-prod-88"
+  },
+
+                                                {
+    "id": "prod-89",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง แบบ 89",
+    "category": "ตู้ที่ 26",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/76.pf89.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/76.pf89.png",
+    "audio": "",
+    "targetId": "detail-prod-89s"
+  },
+
+                                                  {
+    "id": "prod-90",
+    "name": "เครื่องยิงจรวดต่อต้านรถถังเบา M72A2",
+    "category": "ตู้ที่ 27",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/27/77.m72a2.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/27/77.m72a2.png",
+    "audio": "",
+    "targetId": "detail-prod-90"
+  },
+
+                                                  {
+    "id": "prod-91",
+    "name": "เครื่องยิงจรวดต่อสู้รถถัง แบบ 89",
+    "category": "ตู้ที่ 27",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/76.pf89.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/sound/rifle/26/76.pf89.png",
+    "audio": "",
+    "targetId": "detail-prod-91"
+  },
+
+                                                    {
+    "id": "prod-92",
+    "name": "อาวุธต่อสู้รถถัง AT4",
+    "category": "ตู้ที่ 28",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/28/78.at4.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/28/78.at4.png",
+    "audio": "",
+    "targetId": "detail-prod-92"
+  },
+
+                                                    {
+    "id": "prod-93",
+    "name": "อาวุธต่อสู้รถถัง C90CR (M3)",
+    "category": "ตู้ที่ 28",
+    "image": "https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/28/79.c90.png",
+    "popupImage":"https://pub-0293d481c13741b0853bc26232cc8e20.r2.dev/pic/rifle/28/79.c90.png",
+    "audio": "",
+    "targetId": "detail-prod-93"
+  }
+]
